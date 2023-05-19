@@ -1,4 +1,4 @@
-# Team Number:-06
+ # Team Number:-06
 ## Mentor Name : Prof. Abhinay Gupta
 |Sr.no|Name|Roll No.|SRN|Phone No.|Address|Branch|Image|
 |-----|----|--------|---|---------|-------|-----|------|
