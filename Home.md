@@ -1,1 +1,1 @@
-Welcome to the D_6 wiki!
+# Welcome to the D_6 wiki!
