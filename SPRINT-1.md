@@ -3,4 +3,42 @@
 
 
 # Mass Calculation
-![WhatsApp Image 2023-07-04 at 09 32 21](https://github.com/D-Div-2023/D_6/assets/131358369/3b990ae3-fbb1-4379-9c12-2535d0a27a72)
+m1=stainless rod(threaded)
+m1=v*s
+v=pi*r*r*h
+v=pi*(0.004*0.004)*0.3
+v=0.000015m^3
+m1=v*rho
+m1=110g*2=220g=0.22kg
+
+m2=250g*1=250g=0.25kg
+m3=200g=0.2kg
+m4=250g=0.25kg
+
+f=mui*(m)*g
+f=0.3*(0.22+0.25+0.2+0.25*9.81)
+f=2.7048
+
+T=f*r
+T=2.71*0.004
+T=0.01084kg-m
+T=1.62kg-cm
+
+T=1.084kg-cm
+fos=1.5
+T=1.62kg-cm
+
+As we need precise control over the movement it is advised to use a stepper motor rather than dc motor.
+
+
+
+##Adaptor Calculations
+
+p=1.8*1.62
+p=2.916W
+I=2.916/6
+I=0.486A
+I=0.486*1.5
+I=0.729A
+
+So we need a 9V adaptor with 1A current rating and for arduion 1A and 5V adaptor
