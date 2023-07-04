@@ -32,7 +32,7 @@ As we need precise control over the movement it is advised to use a stepper moto
 
 
 
-##Adaptor Calculations
+## Adaptor Calculations
 
 p=1.8*1.62
 p=2.916W
