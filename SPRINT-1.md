@@ -4,12 +4,12 @@
 
 # Mass Calculation
 m1=stainless rod(threaded)
-m1=v*s
+m1=v x s
 v=pi*r^2*h
 v=pi*(0.004*0.004)*0.3
 v=0.000015m^3
 m1=v*rho
-m1=110g*2=220g=0.22kg
+m1=110g x 2=220g=0.22kg
 
 m2=250g*1=250g=0.25kg
 m3=200g=0.2kg
