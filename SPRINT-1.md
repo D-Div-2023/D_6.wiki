@@ -5,7 +5,7 @@
 # Mass Calculation
 m1=stainless rod(threaded)
 m1=v*s
-v=pi*r*r*h
+v=pi*r^2*h
 v=pi*(0.004*0.004)*0.3
 v=0.000015m^3
 m1=v*rho
