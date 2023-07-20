@@ -86,4 +86,4 @@ fos=1.5
 
 =>v=9.4v
 
-So we need a 9V adaptor with 1A current rating and for arduion 1A and 5V adaptor
+So we need a 12V adaptor with 1A current rating for Each motor and for arduino 5V 1A adaptor
