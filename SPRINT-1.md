@@ -8,40 +8,37 @@ Mass of threaded rod(m1):
 
 m1=stainless rod(threaded)
 
-m1=v x s
+=>m1=v x s
 
 v=pi*r^2*h
 
 v=pi*(0.004*0.004)*0.3
 
-v=0.000015m^3
+=>v=0.000015m^3
 
 m1=v x rho
 
 m1=110g x 2=220g
 
-m1=0.22kg
+=>m1=0.22kg
 
 m2=Mass of stepper motor:
 
 m2=250g x 1=250g
 
-m2=0.25kg
+=>m2=0.25kg
 
 m3=mass of aluminium rod:
 
 m3=200g=0.2kg
 
-m3=0.4kg
+=>m3=0.4kg
 
-m4=Mass of brush=100gm
-
-0.1kg
-
+m4=Mass of brush=100gm=0.1kg
 
 m5=mass of other materials
 
-m4=1kg
+m5=1kg
 
 Total Mass=m1+m2+m3+m4+m5=2.17kg
 
@@ -52,20 +49,20 @@ f=mui*(m)*g
             
 f=0.3*(2.17)*9.81
 
-f=6.38 N
+=>f=6.38 N
 
 # Torque Calculation
 T=f x r
 
-T=2.71*0.004
+=>T=2.71*0.004
 
-T=0.02554kg-m
+=>T=0.02554kg-m
 
-T=2.554kg-cm
+=>T=2.554kg-cm
 
 fos=1.5
 
-T=3.83 kg-cm
+=>T=3.83 kg-cm
 
 As we need precise control over the movement it is advised to use a stepper motor of 3.83 kg-cm torque.
 
@@ -77,14 +74,14 @@ p=w*t
 
 p=1.8*3.83
 
-p=6.894W
+=>p=6.894W
 
 v=P/I
 
-v=6.26
+=>v=6.26
 
 fos=1.5
 
-v=9.4v
+=>v=9.4v
 
 So we need a 9V adaptor with 1A current rating and for arduion 1A and 5V adaptor
