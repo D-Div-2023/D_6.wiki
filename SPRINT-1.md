@@ -66,7 +66,7 @@ fos=1.5
 
 =>T=3.83 kg-cm
 
-As we need precise control over the movement it is advised to use a stepper motor of 3.83 kg-cm torque.
+As we need precise control over the movement it is advised to use a stepper motor of 3.83 kg-cm torque or more.
 
 
 
