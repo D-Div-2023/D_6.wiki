@@ -73,11 +73,18 @@ As we need precise control over the movement it is advised to use a stepper moto
 
 # Adaptor Calculations
 
-p=1.8*1.62
-p=2.916W
-I=2.916/6
-I=0.486A
-I=0.486*1.5
-I=0.729A
+p=w*t
+
+p=1.8*3.83
+
+p=6.894W
+
+v=P/I
+
+v=6.26
+
+fos=1.5
+
+v=9.4v
 
 So we need a 9V adaptor with 1A current rating and for arduion 1A and 5V adaptor
