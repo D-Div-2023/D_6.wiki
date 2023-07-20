@@ -1,6 +1,8 @@
 # Virtual Implementation (3D Modelling)
 ![image](https://github.com/D-Div-2023/D_6/assets/131358369/bc3ec8ed-7592-4ab4-af3c-2f2cf07ecc31)
 
+# Circuit Diagram
+<img src="https://github.com/D-Div-2023/D_6/assets/131358369/587eee0e-b067-472b-9faf-473f8d41b7c5" height=700px width=800px/>
 
 # Mass Calculation
 Total mass=mass of threaded rod + mass of another motor + mass of aluminium rod*2 + Mass of brush + other mass of some basic materials
