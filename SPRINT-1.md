@@ -3,32 +3,71 @@
 
 
 # Mass Calculation
+Total mass=mass of threaded rod + mass of another motor + mass of aluminium rod*2 + Mass of brush + other mass of some basic materials
+Mass of threaded rod(m1):
+
 m1=stainless rod(threaded)
+
 m1=v x s
+
 v=pi*r^2*h
+
 v=pi*(0.004*0.004)*0.3
+
 v=0.000015m^3
+
 m1=v x rho
-m1=110g x 2=220g=0.22kg
 
-m2=250g x 1=250g=0.25kg
+m1=110g x 2=220g
+
+m1=0.22kg
+
+m2=Mass of stepper motor:
+
+m2=250g x 1=250g
+
+m2=0.25kg
+
+m3=mass of aluminium rod:
+
 m3=200g=0.2kg
-m4=250g=0.25kg
 
-f=mui*(m)*g
-f=0.3*(0.22+0.25+0.2+0.25*9.81)
-f=2.7048
+m3=0.4kg
 
+m4=Mass of brush=100gm
+
+0.1kg
+
+
+m5=mass of other materials
+
+m4=1kg
+
+Total Mass=m1+m2+m3+m4+m5=2.17kg
+
+# FORCE
+
+f=mui*(m)*g   
+    [ mui=co efficient of friction, between steel(motor shaft) and threaded rod ]
+            
+f=0.3*(2.17)*9.81
+
+f=6.38 N
+
+# Torque Calculation
 T=f x r
+
 T=2.71*0.004
-T=0.01084kg-m
-T=1.62kg-cm
 
-T=1.084kg-cm
+T=0.02554kg-m
+
+T=2.554kg-cm
+
 fos=1.5
-T=1.62kg-cm
 
-As we need precise control over the movement it is advised to use a stepper motor rather than dc motor.
+T=3.83 kg-cm
+
+As we need precise control over the movement it is advised to use a stepper motor of 3.83 kg-cm torque.
 
 
 
